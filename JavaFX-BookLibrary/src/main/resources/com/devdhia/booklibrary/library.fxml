@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.devdhia.booklibrary.ShelfView?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" styleClass="app">
+    <top>
+        <HBox spacing="12" alignment="CENTER_LEFT" styleClass="header">
+            <VBox>
+                <Label text="Book Library" styleClass="app-title"/>
+                <Label fx:id="summary" styleClass="summary"/>
+            </VBox>
+            <Region HBox.hgrow="ALWAYS"/>
+            <TextField fx:id="search" promptText="Search title, author or genre" prefColumnCount="19"/>
+            <ComboBox fx:id="statusFilter"/>
+        </HBox>
+    </top>
+    <center>
+        <StackPane>
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="shelf-scroll">
+                <ShelfView fx:id="shelf" styleClass="shelf"/>
+            </ScrollPane>
+            <VBox fx:id="emptyBox" alignment="CENTER" spacing="16" pickOnBounds="false">
+                <Label fx:id="emptyText" styleClass="empty" wrapText="true"/>
+                <Button fx:id="samples" text="Add 14 classics" onAction="#addSamples" styleClass="primary"/>
+            </VBox>
+        </StackPane>
+    </center>
+    <right>
+        <VBox spacing="13" styleClass="form" prefWidth="300" minWidth="280">
+            <HBox alignment="CENTER_LEFT">
+                <Label fx:id="formTitle" styleClass="form-title"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="create" text="New book" onAction="#newBook"/>
+            </HBox>
+            <VBox spacing="4"><Label text="Title"/><TextField fx:id="title" onAction="#save"/></VBox>
+            <VBox spacing="4"><Label text="Author"/><TextField fx:id="author" onAction="#save"/></VBox>
+            <VBox spacing="4"><Label text="Genre"/><ComboBox fx:id="genre" editable="true" maxWidth="Infinity"/></VBox>
+            <VBox spacing="4"><Label text="Pages"/><TextField fx:id="pages" onAction="#save"/></VBox>
+            <VBox spacing="4"><Label text="Status"/><ComboBox fx:id="status" maxWidth="Infinity"/></VBox>
+            <VBox spacing="4"><Label text="Rating"/><ComboBox fx:id="rating" maxWidth="Infinity"/></VBox>
+            <HBox spacing="8">
+                <Button fx:id="save" text="Save book" onAction="#save" styleClass="primary"/>
+                <Button fx:id="delete" text="Delete" onAction="#delete"/>
+            </HBox>
+            <Label fx:id="message" styleClass="message" wrapText="true"/>
+        </VBox>
+    </right>
+</BorderPane>

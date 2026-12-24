@@ -1,0 +1,24 @@
+.root { -fx-font-family: "Bahnschrift"; -fx-font-size: 14px; -fx-accent: #E9C46A; -fx-focus-color: #E9C46A; -fx-faint-focus-color: transparent; }
+.app { -fx-background-color: #101C2C; -fx-padding: 24 30 24 30; }
+.label { -fx-text-fill: #E6ECF3; }
+.app-title { -fx-font-size: 25px; }
+.muted { -fx-text-fill: #A9B8CA; }
+.counters { -fx-font-size: 16px; }
+
+.button { -fx-background-color: #24374F; -fx-text-fill: #E6ECF3; -fx-background-radius: 3; -fx-padding: 9 14; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #304865; }
+.button.primary { -fx-background-color: #E9C46A; -fx-text-fill: #101C2C; }
+.button.primary:hover { -fx-background-color: #F3D68C; }
+.button:focused { -fx-border-color: #FFFFFF; -fx-border-width: 2; -fx-border-radius: 4; -fx-border-insets: -3; }
+
+.combo-box { -fx-background-color: #24374F; -fx-background-radius: 3; -fx-cursor: hand; }
+.combo-box > .list-cell { -fx-text-fill: #E6ECF3; }
+.combo-box > .arrow-button > .arrow { -fx-background-color: #E6ECF3; }
+.combo-box:focused { -fx-background-color: #FFFFFF, #24374F; -fx-background-insets: -2, 0; }
+.combo-box-popup > .list-view { -fx-background-color: #24374F; }
+.combo-box-popup > .list-view .list-cell { -fx-background-color: #24374F; -fx-text-fill: #E6ECF3; -fx-padding: 7 12; }
+.combo-box-popup > .list-view .list-cell:hover { -fx-background-color: #35506F; }
+
+.slider .track { -fx-background-color: #35506F; -fx-pref-height: 5; -fx-background-radius: 0; }
+.slider .thumb { -fx-background-color: #E9C46A; -fx-background-radius: 2; -fx-pref-width: 11; -fx-pref-height: 20; }
+.slider:focused .thumb { -fx-background-color: #FFFFFF; }

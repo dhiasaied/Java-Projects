@@ -1,0 +1,39 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-accent: #1D1D1F;
+    -fx-focus-color: #1D1D1F;
+    -fx-faint-focus-color: transparent;
+}
+.specimen { -fx-padding: 34 44 44 44; -fx-pref-width: 620; }
+.ratio { -fx-font-size: 150px; -fx-font-weight: bold; }
+.verdict { -fx-font-size: 22px; }
+.specimen-heading { -fx-font-size: 32px; -fx-font-weight: bold; }
+.specimen-body { -fx-font-size: 17px; -fx-max-width: 520; }
+.specimen-small { -fx-font-size: 13px; }
+.sample-button { -fx-font-size: 16px; -fx-padding: 11 20; -fx-background-radius: 8; }
+
+.tools-scroll { -fx-background-color: #F2F2F3; -fx-padding: 0; -fx-pref-width: 390; -fx-min-width: 370; }
+.tools-scroll > .viewport { -fx-background-color: #F2F2F3; }
+.tools { -fx-background-color: #F2F2F3; -fx-padding: 28 28 24 28; }
+.tools .label { -fx-text-fill: #1D1D1F; }
+.app-title { -fx-font-size: 22px; -fx-font-weight: bold; }
+.editor-title, .section-title { -fx-font-size: 16px; -fx-font-weight: bold; }
+.tools .muted { -fx-text-fill: #5C5C62; }
+.swatch { -fx-min-width: 30; -fx-min-height: 30; -fx-max-height: 30; -fx-background-radius: 15; -fx-border-color: #8A8A90; -fx-border-radius: 15; }
+.hex { -fx-font-family: "Consolas"; -fx-font-size: 16px; -fx-background-color: #8A8A90, #FFFFFF; -fx-background-insets: 0, 1; -fx-background-radius: 6, 5; }
+.hex:focused { -fx-background-color: #1D1D1F, #FFFFFF; -fx-background-insets: -1, 1; }
+.hex.invalid { -fx-background-color: #B3261E, #FFF3F2; -fx-background-insets: -1, 1; }
+
+.slider .track { -fx-background-color: #C9C9CE; -fx-pref-height: 4; -fx-background-radius: 2; }
+.slider .thumb { -fx-background-color: #1D1D1F; -fx-pref-width: 16; -fx-pref-height: 16; -fx-background-radius: 8; }
+.slider:focused .thumb { -fx-background-color: #1D1D1F, #FFFFFF; -fx-background-insets: 0, 4; }
+
+.button { -fx-background-color: #DEDEE2; -fx-text-fill: #1D1D1F; -fx-background-radius: 6; -fx-padding: 8 14; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #D0D0D6; }
+.button:focused { -fx-background-color: #1D1D1F, #DEDEE2; -fx-background-insets: -2, 0; }
+.combo-box { -fx-background-color: #DEDEE2; -fx-background-radius: 6; }
+.combo-box:focused { -fx-background-color: #1D1D1F, #DEDEE2; -fx-background-insets: -2, 0; }
+.tools .result { -fx-font-weight: bold; -fx-alignment: center; -fx-background-radius: 4; -fx-padding: 2 8; }
+.tools .result.pass { -fx-background-color: #D6EBDD; -fx-text-fill: #14532D; }
+.tools .result.fail { -fx-background-color: #F6D9D6; -fx-text-fill: #8C1D18; }

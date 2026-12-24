@@ -1,0 +1,8 @@
+.paper { -fx-background-color: #FFFFFF; -fx-padding: 44 40 40 40; -fx-font-family: "Calibri"; }
+.paper .label { -fx-text-fill: #17262F; -fx-font-size: 12px; }
+.paper .paper-title { -fx-font-size: 40px; -fx-font-weight: bold; -fx-text-fill: #1F3B4D; }
+.paper .paper-number { -fx-font-size: 15px; }
+.paper .paper-label { -fx-font-weight: bold; -fx-text-fill: #1F3B4D; }
+.paper .paper-head { -fx-background-color: #1F3B4D; -fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-padding: 6 7; }
+.paper .paper-cell { -fx-padding: 6 7; -fx-border-color: transparent transparent #CFD9DF transparent; }
+.paper .paper-total { -fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: #1F3B4D; -fx-padding: 5 0 0 0; }

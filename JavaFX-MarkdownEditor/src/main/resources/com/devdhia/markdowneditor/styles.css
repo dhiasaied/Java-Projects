@@ -1,0 +1,43 @@
+.root { -fx-font-family: "Segoe UI"; -fx-font-size: 14px; -fx-accent: #0B4F4A; -fx-focus-color: #0B4F4A; -fx-faint-focus-color: transparent; }
+.app { -fx-background-color: #FFFFFF; }
+.toolbar { -fx-background-color: #0B4F4A; -fx-padding: 9 14; }
+.button, .menu-button { -fx-background-color: transparent; -fx-text-fill: #FFFFFF; -fx-background-radius: 4; -fx-padding: 7 11; -fx-cursor: hand; }
+.menu-button { -fx-padding: 2 4; }
+.menu-button > .label { -fx-text-fill: #FFFFFF; }
+.menu-button > .arrow-button > .arrow { -fx-background-color: #FFFFFF; }
+.button:hover, .menu-button:hover { -fx-background-color: #176A63; }
+.button:focused, .menu-button:focused { -fx-border-color: #FFEB6B; -fx-border-width: 2; -fx-border-radius: 4; -fx-border-insets: -1; }
+.dialog-pane .button { -fx-background-color: #0B4F4A; }
+.dialog-pane .button:hover { -fx-background-color: #176A63; }
+
+.split-pane { -fx-background-color: #FFFFFF; -fx-padding: 0; -fx-background-insets: 0; }
+.split-pane > .split-pane-divider { -fx-background-color: #D5E1DF; -fx-padding: 0 3; }
+.text-area { -fx-font-family: "Consolas"; -fx-font-size: 15px; -fx-background-color: #EFF5F4; -fx-text-fill: #16302D; -fx-padding: 0; -fx-background-insets: 0; -fx-background-radius: 0; }
+.text-area .content { -fx-background-color: #EFF5F4; -fx-padding: 26 26 40 30; }
+.text-area .scroll-pane { -fx-background-color: #EFF5F4; }
+.text-area { -fx-highlight-fill: #FFEB6B; -fx-highlight-text-fill: #16302D; }
+
+.preview-scroll { -fx-background-color: #FFFFFF; -fx-padding: 0; }
+.preview-scroll > .viewport { -fx-background-color: #FFFFFF; }
+.preview { -fx-padding: 26 36 48 36; -fx-background-color: #FFFFFF; }
+.preview .text { -fx-fill: #16302D; -fx-font-size: 16px; }
+.paragraph { -fx-line-spacing: 4; }
+.preview .h1 .text { -fx-font-size: 34px; -fx-font-weight: bold; }
+.preview .h2 .text { -fx-font-size: 23px; -fx-font-weight: bold; }
+.preview .h3 .text { -fx-font-size: 19px; -fx-font-weight: bold; }
+.preview .h4 .text, .preview .h5 .text, .preview .h6 .text { -fx-font-size: 16px; -fx-font-weight: bold; }
+.preview .h2, .preview .h3 { -fx-padding: 10 0 0 0; }
+.preview .text.bold { -fx-font-weight: bold; }
+.preview .text.italic { -fx-font-style: italic; }
+.preview .text.inline-code { -fx-font-family: "Consolas"; -fx-fill: #0B4F4A; }
+.preview .text.link { -fx-fill: #0B5FB0; -fx-underline: true; -fx-cursor: hand; }
+.quote { -fx-background-color: #FFF3A1; -fx-padding: 14 18; }
+.code-block { -fx-font-family: "Consolas"; -fx-font-size: 15px; -fx-text-fill: #EAF5F3; -fx-background-color: #16302D; -fx-padding: 14 18; -fx-background-radius: 4; }
+.marker { -fx-font-size: 16px; -fx-text-fill: #0B4F4A; }
+.rule { -fx-min-height: 2; -fx-pref-height: 2; -fx-background-color: #D5E1DF; }
+.table-head, .table-cell-text { -fx-padding: 7 16 7 0; -fx-border-color: transparent transparent #D5E1DF transparent; }
+.preview .table-head .text { -fx-font-weight: bold; }
+.preview .check-box:disabled { -fx-opacity: 1; }
+.footer { -fx-padding: 7 16; -fx-background-color: #EFF5F4; }
+.footer .label { -fx-text-fill: #3F5B57; }
+.preview .code-block .text { -fx-fill: #EAF5F3; -fx-font-family: "Consolas"; -fx-font-size: 15px; }

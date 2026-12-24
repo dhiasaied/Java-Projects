@@ -1,0 +1,23 @@
+.root { -fx-font-family: "Trebuchet MS"; -fx-font-size: 15px; -fx-accent: #3A1610; -fx-focus-color: #FFF1DC; -fx-faint-focus-color: transparent; }
+.app { -fx-padding: 34 40; }
+.app.focus { -fx-background-color: #B83220; }
+.app.break { -fx-background-color: #14615C; }
+.label, .check-box { -fx-text-fill: #FFFFFF; }
+.clock { -fx-font-size: 84px; -fx-font-weight: bold; }
+.hint { -fx-text-fill: #FFE6DC; }
+.break .hint { -fx-text-fill: #D9F2EF; }
+.count { -fx-font-size: 18px; -fx-font-weight: bold; -fx-padding: 8 0 0 0; }
+.entry { -fx-font-size: 16px; }
+
+.text-field { -fx-background-color: #FFF1DC; -fx-text-fill: #3A1610; -fx-prompt-text-fill: #7D5548; -fx-background-radius: 8; -fx-padding: 11 14; }
+.text-field:focused { -fx-background-color: #3A1610, #FFF1DC; -fx-background-insets: -3, 0; }
+.button { -fx-background-color: rgba(0, 0, 0, 0.22); -fx-text-fill: #FFFFFF; -fx-background-radius: 8; -fx-padding: 11 18; -fx-cursor: hand; }
+.button:hover { -fx-background-color: rgba(0, 0, 0, 0.34); }
+.button.primary { -fx-background-color: #FFF1DC; -fx-text-fill: #3A1610; -fx-font-weight: bold; }
+.button.primary:hover { -fx-background-color: #FFFFFF; }
+.button:focused, .toggle-button:focused { -fx-border-color: #FFFFFF; -fx-border-width: 2; -fx-border-radius: 10; -fx-border-insets: -4; }
+.toggle-button { -fx-background-color: transparent; -fx-text-fill: #FFFFFF; -fx-background-radius: 8; -fx-padding: 8 13; -fx-cursor: hand; }
+.toggle-button:selected { -fx-background-color: rgba(0, 0, 0, 0.28); }
+.check-box .box { -fx-background-color: #FFF1DC; -fx-background-radius: 3; }
+.check-box:focused .box { -fx-background-color: #3A1610, #FFF1DC; -fx-background-insets: -2, 0; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; -fx-padding: 0; }

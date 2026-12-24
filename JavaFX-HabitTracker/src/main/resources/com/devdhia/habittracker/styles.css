@@ -1,0 +1,35 @@
+.root { -fx-font-family: "Candara"; -fx-font-size: 15px; -fx-accent: #F2684A; -fx-focus-color: #12372A; -fx-faint-focus-color: transparent; }
+.app { -fx-background-color: #D5EADF; }
+.header { -fx-padding: 26 32 14 32; }
+.month { -fx-font-size: 38px; -fx-font-weight: bold; -fx-text-fill: #12372A; }
+.summary { -fx-font-size: 16px; -fx-text-fill: #35594B; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; -fx-padding: 0; }
+.grid { -fx-padding: 8 32 20 32; -fx-vgap: 8; }
+.day-head { -fx-text-fill: #35594B; -fx-text-alignment: center; -fx-font-size: 13px; }
+.day-head.today { -fx-text-fill: #A83218; -fx-font-weight: bold; }
+.habit-name { -fx-background-color: transparent; -fx-text-fill: #12372A; -fx-font-size: 17px; -fx-padding: 5 8 5 0; }
+.habit-name:hover { -fx-underline: true; }
+
+.cell { -fx-background-color: #BEDCCD; -fx-background-radius: 15; -fx-background-insets: 3; -fx-pref-height: 32; -fx-min-height: 32; -fx-min-width: 0; -fx-padding: 0; -fx-cursor: hand; }
+.cell:hover { -fx-background-color: #A5CDB9; }
+.cell:disabled { -fx-opacity: 0.35; }
+.cell:selected { -fx-background-color: #F2684A; }
+.cell:selected:hover { -fx-background-color: #DB5536; }
+.cell.start { -fx-background-radius: 15 0 0 15; -fx-background-insets: 3 -1 3 3; }
+.cell.middle { -fx-background-radius: 0; -fx-background-insets: 3 -1 3 -1; }
+.cell.end { -fx-background-radius: 0 15 15 0; -fx-background-insets: 3 3 3 -1; }
+.cell:focused { -fx-border-color: #12372A; -fx-border-width: 2; -fx-border-radius: 15; }
+
+.streak { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #A83218; }
+.best { -fx-font-size: 17px; -fx-text-fill: #35594B; }
+.empty { -fx-font-size: 18px; -fx-text-fill: #35594B; -fx-padding: 30 0; }
+.footer { -fx-padding: 16 32 24 32; }
+.footer .text-field { -fx-background-color: #FFFFFF; -fx-background-radius: 20; -fx-padding: 9 16; }
+.footer .text-field:focused { -fx-background-color: #12372A, #FFFFFF; -fx-background-insets: -2, 0; }
+.status { -fx-text-fill: #12372A; }
+.button { -fx-background-color: #BEDCCD; -fx-text-fill: #12372A; -fx-background-radius: 20; -fx-padding: 8 18; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #A5CDB9; }
+.button.primary { -fx-background-color: #12372A; -fx-text-fill: #FFFFFF; }
+.button.primary:hover { -fx-background-color: #1F5140; }
+.button.habit-name, .button.habit-name:hover { -fx-background-color: transparent; -fx-padding: 5 8 5 0; }
+.button:focused { -fx-border-color: #12372A; -fx-border-width: 2; -fx-border-radius: 20; -fx-border-insets: -2; }

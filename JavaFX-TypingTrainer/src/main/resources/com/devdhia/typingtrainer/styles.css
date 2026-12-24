@@ -1,0 +1,17 @@
+.root { -fx-font-family: "Segoe UI"; -fx-font-size: 14px; -fx-accent: #2A6FDB; -fx-focus-color: #2A6FDB; -fx-faint-focus-color: transparent; }
+.app { -fx-background-color: #D9DCE1; -fx-padding: 26 34 28 34; }
+.label { -fx-text-fill: #24282E; }
+.app-title { -fx-font-size: 25px; -fx-font-weight: bold; }
+.figure { -fx-font-size: 21px; }
+.passage { -fx-background-color: #FFFFFF; -fx-background-radius: 10; -fx-padding: 26 30; -fx-line-spacing: 9; -fx-border-color: transparent; -fx-border-width: 2; -fx-border-radius: 10; -fx-cursor: text; }
+.passage:focused { -fx-border-color: #2A6FDB; }
+.letter { -fx-font-family: "Consolas"; -fx-font-size: 25px; }
+.letter.waiting { -fx-fill: #6A717C; }
+.letter.current { -fx-fill: #2A6FDB; -fx-font-weight: bold; }
+.letter.correct { -fx-fill: #14171B; }
+.letter.wrong { -fx-fill: #C2321C; }
+.message { -fx-font-size: 16px; }
+.button, .combo-box { -fx-background-color: #FFFFFF; -fx-text-fill: #24282E; -fx-background-radius: 7; -fx-cursor: hand; }
+.button { -fx-padding: 8 16; }
+.button:hover, .combo-box:hover { -fx-background-color: #F0F3F7; }
+.button:focused, .combo-box:focused { -fx-background-color: #2A6FDB, #FFFFFF; -fx-background-insets: -2, 0; -fx-background-radius: 8, 7; }

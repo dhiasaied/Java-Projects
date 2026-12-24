@@ -1,0 +1,31 @@
+.root { -fx-font-family: "Segoe UI"; -fx-font-size: 14px; -fx-accent: #20304F; -fx-focus-color: #20304F; -fx-faint-focus-color: transparent; }
+.app { -fx-background-color: #C9D6E8; -fx-padding: 30 36; }
+.app-title { -fx-font-family: "Georgia"; -fx-font-size: 40px; -fx-text-fill: #20304F; }
+.label { -fx-text-fill: #20304F; }
+.muted { -fx-text-fill: #3E5073; -fx-font-size: 15px; }
+.time { -fx-font-family: "Georgia"; -fx-font-size: 26px; }
+.section { -fx-font-size: 16px; -fx-font-weight: bold; -fx-padding: 8 0 0 0; }
+.message { -fx-font-size: 15px; }
+
+.board { -fx-background-color: #FFFFFF; -fx-border-color: #20304F; -fx-border-width: 3; }
+.cell { -fx-background-color: #FFFFFF; -fx-border-color: transparent #B4C1D6 #B4C1D6 transparent; -fx-border-width: 1; -fx-cursor: hand; }
+.cell.edge-right { -fx-border-color: transparent #20304F #B4C1D6 transparent; -fx-border-width: 1 2.5 1 1; }
+.cell.edge-bottom { -fx-border-color: transparent #B4C1D6 #20304F transparent; -fx-border-width: 1 1 2.5 1; }
+.cell.edge-both { -fx-border-color: transparent #20304F #20304F transparent; -fx-border-width: 1 2.5 2.5 1; }
+.cell .label { -fx-font-family: "Georgia"; -fx-font-size: 31px; -fx-text-fill: #1D55B8; }
+.cell.clue .label { -fx-text-fill: #20304F; }
+.cell .notes .note { -fx-font-family: "Segoe UI"; -fx-font-size: 11px; -fx-text-fill: #3E5073; -fx-min-width: 15; -fx-alignment: center; -fx-min-height: 15; -fx-pref-height: 15; }
+.cell.related { -fx-background-color: #EDF2F9; }
+.cell.same { -fx-background-color: #FFF1B8; }
+.cell.selected { -fx-background-color: #FFD94D; }
+.cell.conflict { -fx-background-color: #FBD9D6; }
+.cell.conflict.selected { -fx-background-color: #F5A9A3; }
+.cell.conflict .label { -fx-text-fill: #9C1C14; }
+.cell.won { -fx-background-color: #FFD94D; }
+
+.button, .toggle-button { -fx-background-color: #FFFFFF; -fx-text-fill: #20304F; -fx-background-radius: 4; -fx-padding: 9 12; -fx-cursor: hand; }
+.button:hover, .toggle-button:hover { -fx-background-color: #EDF2F9; }
+.button:pressed { -fx-background-color: #FFD94D; }
+.toggle-button:selected { -fx-background-color: #20304F; -fx-text-fill: #FFFFFF; }
+.key { -fx-font-family: "Georgia"; -fx-font-size: 24px; -fx-pref-width: 68; -fx-pref-height: 54; -fx-padding: 0; }
+.key:disabled { -fx-opacity: 0.35; }

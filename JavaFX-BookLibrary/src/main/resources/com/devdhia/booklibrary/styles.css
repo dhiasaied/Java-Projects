@@ -1,0 +1,31 @@
+.root { -fx-font-family: "Georgia"; -fx-font-size: 14px; -fx-accent: #24483E; -fx-focus-color: #24483E; -fx-faint-focus-color: transparent; }
+.app { -fx-background-color: #24483E; }
+.header { -fx-padding: 24 30 14 30; }
+.app-title { -fx-font-size: 30px; -fx-text-fill: #FFFFFF; }
+.summary { -fx-text-fill: #CFE0D8; }
+.shelf-scroll, .shelf-scroll > .viewport { -fx-background-color: transparent; -fx-padding: 0; }
+.shelf { -fx-padding: 16 26 30 30; }
+.shelf-row { -fx-padding: 14 12 0 12; }
+.plank { -fx-background-color: #B9854E; -fx-min-height: 13; -fx-pref-height: 13; }
+.spine { -fx-background-radius: 3 3 0 0; -fx-padding: 0; -fx-cursor: hand; }
+.spine:hover { -fx-opacity: 0.88; }
+.spine:focused, .spine.chosen { -fx-border-color: #FFFFFF; -fx-border-width: 3; -fx-border-radius: 3 3 0 0; }
+.spine-title { -fx-font-size: 14px; -fx-line-spacing: -1; }
+.empty { -fx-text-fill: #FFFFFF; -fx-font-size: 19px; }
+
+.form { -fx-background-color: #F0EBDD; -fx-padding: 24 24 20 24; }
+.form .label { -fx-text-fill: #24302B; }
+.form-title { -fx-font-size: 21px; }
+.text-field, .combo-box { -fx-background-color: #FFFFFF; -fx-background-radius: 4; -fx-background-insets: 0; }
+.text-field { -fx-padding: 8 10; -fx-text-fill: #24302B; }
+.combo-box { -fx-padding: 2; }
+.combo-box .text-field { -fx-padding: 6 8; }
+.combo-box .arrow-button { -fx-background-color: transparent; }
+.text-field:focused, .combo-box:focused { -fx-background-color: #D9A441, #FFFFFF; -fx-background-insets: -2, 0; }
+.text-field.invalid { -fx-background-color: #A33A1E, #FFF1EC; -fx-background-insets: -2, 0; }
+.button { -fx-background-color: #DCD4BF; -fx-text-fill: #24302B; -fx-background-radius: 4; -fx-padding: 9 14; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #CDC3A9; }
+.button.primary { -fx-background-color: #D9A441; }
+.button.primary:hover { -fx-background-color: #E7B75C; }
+.button:focused { -fx-border-color: #24302B; -fx-border-width: 2; -fx-border-radius: 4; -fx-border-insets: -2; }
+.button.spine:focused { -fx-border-color: #FFFFFF; -fx-border-width: 3; -fx-border-insets: 0; }
