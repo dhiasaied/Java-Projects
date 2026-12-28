@@ -36,7 +36,7 @@ JavaFX Sudoku creates a new puzzle at three difficulty levels and checks that it
 
 ## UI/UX Design
 
-The board uses ink blue `#20304F` on white, with Georgia numerals inspired by printed puzzles. Yellow marks the selected cell, player digits are blue and conflicts are red. The completion wave starts from the last digit played.
+The board uses ink blue `#20304F` on white, with Georgia numerals in the style of printed puzzles. Yellow marks the selected cell, player digits are blue and conflicts are red. The completion wave starts from the last digit played.
 
 ## Project Architecture
 
